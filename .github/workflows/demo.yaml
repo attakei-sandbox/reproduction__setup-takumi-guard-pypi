@@ -9,18 +9,18 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
-      - run: 'uv --verbose add sphinx'
+      - run: 'uv --verbose add bottle'
   using-original:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
       - uses: flatt-security/setup-takumi-guard-pypi@v1
-      - run: 'uv --verbose add sphinx'
+      - run: 'uv --verbose add bottle'
   using-patched:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
       - uses: attakei-lab/setup-takumi-guard-pypi@attakei-patch-1-uv
-      - run: 'uv --verbose add sphinx'
+      - run: 'uv --verbose add bottle'
